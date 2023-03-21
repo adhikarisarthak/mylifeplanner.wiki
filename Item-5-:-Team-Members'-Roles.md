@@ -1,10 +1,10 @@
 # Meet the team:
 
-## Sarthak Adhikari
+### Sarthak Adhikari
 
-## Triet Nguyen
+### Triet Nguyen
 
-## Brooklyn Dressel
+### Brooklyn Dressel
 
 # Meeting Plan:
 Our group will meet one to two times a week via discord call. The time will vary week to week depending on our schedules.
