@@ -18,6 +18,4 @@ Take the Mystery off tipping!
 
 [[Links]]
 
-[[Trello Schedule]]
-
 ## 📽 YouTube Video Link
