@@ -1,12 +1,14 @@
-## A. Core Values
-* Integrity: Everyone who represents the organization is committed to acting in a way that is consistent with the company's values. 
-* Honesty: Not only the optimal course of action. Being honest and trustworthy in your actions will win you the respect of your coworkers, clients, and the general public.
-* Fairness: demonstrating the basic decency that we all expect and deserve from one another.
-* Diversity and Inclusion: Organizations succeed by integrating a variety of backgrounds and lived experiences into a setting where everyone has an equal opportunity.
-* Teamwork. People are capable of building something bigger than themselves when they collaborate.
+* Using stack to build entry journal as in a database
+* Each Journal will be give a unique ID and a timestamp of creation
+* Password protection will be optional at creation time or further in future
+* If password is requested then we will have keyword generation by user choice and using PIV checking system to check on keyword entry everytime.
+* Journal unique ID can be searched using Binary Tree search algorithm
+* Among deletion unique ID of all items will not be changed or reorganized the logic we plan to implement
 
-## B. Motivation
-Everyone is struggling in the current economy, but working-class people have been hit the hardest. The bulk of the people who use the food delivery services are working class, including the drivers. We think that something has to be in place to offer consumers and drivers a little assistance with day-to-day tasks. Food is a need and purchasing it from a restaurant you enjoy shouldn't break the pocketbook.
-
-## C. Summary
-Transparency and Justice to the Drivers.
+## Methods:
+* Add a new journal
+* Open Previous Journal
+* Search for a journal
+* Date
+* Name
+* Delete
