@@ -1,14 +1,14 @@
-Week 1:
+## Week 1:
 Get acquainted with the project's libraries and tools.
-Week 2 to 4:
+## Week 2 to 4:
 Create the user interface and put the functionality for managing and creating entries into place.
-Week 5 to 6:
+## Week 5 to 6:
 Implement the search and classification features between weeks five and six.
-Week 7 to 8:
+## Week 7 to 8:
 Implement the security and encryption features in weeks seven and eight.
-Week 9 to 10:
+## Week 9 to 10:
 Debugging and testing in weeks nine and ten.
-Week 11:
+## Week 11:
 Finishing touches and paperwork.
 
 ## Conclusion:
